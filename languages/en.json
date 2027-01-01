@@ -1,0 +1,6 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "We need access to your photos to add your clothes.",
+    "NSCameraUsageDescription": "We need the camera to photograph your clothes."
+  }
+}
